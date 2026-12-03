@@ -207,7 +207,7 @@ I calculated descriptive statistics, including:
 The mean is considerably higher than the median, suggesting that some unusually large transactions influence the overall average.
 
 To investigate this further, I calculated the skewness of the purchase amount distribution.
-
+ 
 **Skewness: 29.96**
 
 This indicates an extremely positively skewed (right-skewed) distribution.
