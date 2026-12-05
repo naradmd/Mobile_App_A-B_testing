@@ -21,9 +21,5 @@
   </component>
   <component name="VcsDirectoryMappings">
     <mapping directory="$PROJECT_DIR$" vcs="Git" />
-    <mapping directory="$PROJECT_DIR$/Climate_Change" vcs="Git" />
-    <mapping directory="$PROJECT_DIR$/HR analytics" vcs="Git" />
-    <mapping directory="$PROJECT_DIR$/Pasient_noshow/Project" vcs="Git" />
-    <mapping directory="$PROJECT_DIR$/car-model-data-analysis-tableau" vcs="Git" />
   </component>
 </project>
